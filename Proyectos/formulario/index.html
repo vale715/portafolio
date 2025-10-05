@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style/style.css">
+    <title>formulario</title>
+</head>
+
+<body>
+        <form class="formulario">
+            <div>
+                <h1 class="text">REGISTRARSE💕</h1>
+            </div>
+            <div>
+                <input id="nombre" type="text" name="nombre" placeholder="Nombre">
+                <input id="apellido" type="text" name="apellido" placeholder="Apellido">
+                <input id="edad" type="text" name="edad" placeholder="Edad">
+                <input id="email" type="text" name="email" placeholder="Email">
+                <input id="number" type="text" name="telefono" placeholder="Telefono">
+                <input id="pais"  type="text" name="pais"  placeholder="pais">
+                <button type="submit">Enviar</button>
+            </div>
+        </form>
+
+        <h1>DATOS INGRESADOS</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Apellido</th>
+                    <th>Edad</th>
+                    <th>Email</th>
+                    <th>Telefono</th>
+                    <th>Pais</th>
+                </tr>
+            </thead>
+            <tbody id="datosT">
+                <!-- se muestran los datos-->
+            </tbody>
+        </table>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

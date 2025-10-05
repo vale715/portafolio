@@ -1,0 +1,62 @@
+body {/*Esta parte de aca es donde se encuentra el fondoy aca lo podemos alinear y centaralo correctamente*/
+    background-image: url(Img/con1.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 78em;
+    background-repeat: no-repeat;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+h1 {/*Aca es la parte del header*/
+    font-size: 5em;
+    color: rgb(217, 255, 0);
+    text-align: center;
+}
+
+#contactanos label {/*Aca son la letras su tamaño y color de nombre ,nacionalidad,correo entre otras mas*/
+    color: rgb(117, 110, 7);
+    font-size: 3em;
+}
+
+
+#contactanos h2 {/*Aca podemos centrarlo el titulo que esta como titulo en el formulario*/
+    color: rgb(224, 220, 20);
+    font-size: 3em;
+    display: flex;            /* Se usa flexbox */
+    flex-direction: column;   /* Cambia de fila a columna, es decir,  verticalmente */
+    align-items: center;      /* Opcional: centra horizontalmente los elementos dentro del formulario */
+
+}
+form {/*Aca centramos todo al centro*/
+    display: flex;            /* Se usa flexbox */
+    flex-direction: column;   /* Cambia de fila a columna, es decir,  verticalmente */
+    align-items: center;      /* Opcional: centra horizontalmente los elementos dentro del formulario */
+}
+
+#contactanos {/*Aca es para el borde*/
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    border: 3px solid rgb(255, 251, 0);
+}
+
+input {/*Aca podemos cambiar el tamaño de los cuadritos*/
+    font-size: 2.2em;
+    height: 1.5em;
+}
+
+#nacionalidad {
+    font-size: 2em;
+}
+
+#asunto {
+    font-size: 4em;
+    height: 3em;
+    width: 8.5em;
+}
+
+button {
+    font-size: 2em;
+    color: blue;
+}
+/*Toda esta parte abarca los tamaños de los cuadritos*/

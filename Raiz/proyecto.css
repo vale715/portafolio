@@ -1,0 +1,41 @@
+
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.header {
+    background-image: url(Img/prue2.jpg);
+    height: 80em;
+    background-position: center;
+    background-size: cover;
+    padding: 5px;
+    margin: 5px;
+}
+
+h1 {
+    font-size: 7em;
+    color: rgb(21, 19, 184);
+    margin: 0px;
+    text-align: center;
+}
+/*Segunda hoja */
+
+.num1 {/*Aca es para poner todas las imagenes de manera horizontal*/
+    display: flex;
+    align-items: center;
+}
+
+img {/*Aca es para lo del tamaño de la imagen*/
+
+    border-width: 20px;
+    border: 5px solid black;
+    margin: 8em;/*Aca es para que la imagen no este cerca de la otra*/
+}
+
+h2 {
+    font-size: 4em;
+}
+
+p {
+    font-size: 2em;
+}

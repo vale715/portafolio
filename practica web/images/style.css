@@ -1,0 +1,38 @@
+.header {
+    background-image: url(header.jpg);/*aca es el fondo de la primera pagina*/
+    height: 80em;/*ACA SE LE CAMBIA EL TAMAÑO */
+    background-position: center;
+    background-size: cover;/*Esto permite que la imagen se ajuste y no se repita varias veces*/
+    padding: 5px;
+    margin: 5px;    
+}
+h1 {
+    margin-left: 10rem;/*Alineacion ala izquierda*/
+    padding: 0px;/*Aca es para la distancia de ambos parrafos*/
+    font-size: 7em;
+    color: rgb(12, 12, 92);
+    margin-top: 3em;/*Esto sirve para el espacion tambien*/
+
+
+}
+p {
+    margin-top: 2em;/*Aca es para que baje para abajo*/
+    margin-left: 3.5em;
+    font-size: 3em;
+}
+
+/*PRIMERA PAGINA HASTA ACA*/
+
+
+.imagen1 {/*Aca es para que la imagen este de manera correcta junto al texto*/
+    display: flex;
+    align-items: center;
+} 
+
+img {/*Aca es para lo del tamaño de la imagen*/
+    height: 40em;
+    border-width: 20px;
+    border: 5px solid black;
+    margin: 8em;/*Aca es para que la imagen no este cerca de la otra*/
+}
+

@@ -1,0 +1,56 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    padding: 2px;
+    margin: 2px;
+    background: black;
+}
+
+.header {
+    display: flex;
+    align-content: center
+}
+
+img {
+    width: 50vw;   /* mitad del ancho de la pantalla */
+    height: 100vh;
+}
+h1 {
+    text-align: center;
+    font-size: 7em;
+    color: rgb(247, 234, 53);
+}
+
+/*pagina 2*/
+
+
+h2 {
+    text-align: center;
+    font-size: 6em;
+    color: rgb(251, 255, 24);
+}
+
+strong{
+    color: rgb(233, 236, 43);
+}
+.texto ul{
+    color: rgb(255, 254, 244);
+    font-size: 3em;
+    text-align: justify;
+}
+
+.imagenes {
+    display: flex; /* Utiliza flexbox para alinear las imágenes */
+    flex-wrap: wrap; /* Permite que las imágenes se envuelvan si no hay suficiente espacio */
+    justify-content: center; /* Centra las imágenes horizontalmente */
+    margin-bottom: 20px; /* Espacio debajo de imágenes */
+}
+.imagenes img {/*Aca es solo para los espacios*/
+    display: flex;
+    margin: 10px; /* Espacio entre las imágenes */
+    padding: 15px;
+    width: 32em;/*Aca es para los tamaos de las imagenes*/
+    height: 32em;
+}
+.imagenes img:hover {
+    transform: scale(0.8);
+}
